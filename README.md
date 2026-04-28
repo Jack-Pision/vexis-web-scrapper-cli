@@ -38,7 +38,7 @@ export VEXIS_BROWSER_PATH=/path/to/chrome
 ## Clone
 
 ```bash
-git clone git@github.com:Jack-Pision/vexis-web-scrapper-cli.git
+git clone git@github.com:Jack-Pision/vexis-web-scraper-cli.git
 cd vexis/backend
 ```
 
