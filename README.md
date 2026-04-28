@@ -11,6 +11,8 @@ Vexis is a terminal-based web scraper CLI:
 - JSON export to a local file from either flow
 - Default JSON saves land in `Downloads`
 
+This repository is source code only. Clone it locally and run the CLI on your own machine.
+
 ## Prerequisites
 
 - Git
@@ -80,3 +82,9 @@ cargo build
 ## License
 
 MIT
+
+## Author
+
+- Jack Pision
+- X: https://x.com/Jack_pision
+- LinkedIn: https://www.linkedin.com/in/jack-pision-201764377
